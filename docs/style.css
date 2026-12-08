@@ -109,10 +109,14 @@ a:focus-visible {
 }
 
 .profile-intro {
+  max-width: 72ch;
   margin-top: 1.4rem;
 }
 
 .profile-intro p {
+  display: grid;
+  grid-template-columns: 1.25rem minmax(0, 1fr);
+  column-gap: 0.55rem;
   max-width: none;
 }
 
