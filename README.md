@@ -3,7 +3,7 @@
 An English academic homepage made with HTML and CSS. Its theme, **Ivory & Pine**, pairs
 a warm off-white background with dark green links and serif headings.
 
-- Edit `docs/index.html` to update the profile, research interests, or Daily Paper link.
+- Edit `docs/index.html` to update the profile or research interests.
 - Edit `docs/publications.html` or `docs/education.html` to update the corresponding page.
 - Edit `docs/style.css` to adjust the layout or typography.
 - Store public images and files in `docs/assets/`.

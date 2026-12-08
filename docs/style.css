@@ -80,10 +80,6 @@ a:focus-visible {
   margin: 0;
 }
 
-.site-footer p + .footer-meta {
-  margin-top: 0.6rem;
-}
-
 .footer-meta {
   display: flex;
   flex-wrap: wrap;
