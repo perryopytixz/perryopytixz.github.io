@@ -1,5 +1,18 @@
-# Academic Page
+# Pengyu Zhu
 
-This repository hosts the source code for my academic personal website, built with [Quarto](https://quarto.org/).
+An English academic homepage made with HTML and CSS. Its theme, **Ivory & Pine**, pairs
+a warm off-white background with dark green links and serif headings.
 
-If you would like to create your own academic page, refer to the setup guide at [this link](https://perryopytixz.github.io/content/zh/blog/setup-guide.html).
+- Edit `docs/index.html` to update the profile, research interests, or Daily Paper link.
+- Edit `docs/publications.html` or `docs/education.html` to update the corresponding page.
+- Edit `docs/style.css` to adjust the layout or typography.
+- Store public images and files in `docs/assets/`.
+
+Open `docs/index.html` in a browser to preview the site.
+
+The footer uses [Hits](https://hits.sh/) for its shared page view count. The counter carries
+over 520 views from the former homepage. Local previews display this starting value, and page
+loads on `perryopytixz.github.io` are counted by Hits.
+
+In GitHub Pages settings, select **Deploy from a branch** and publish from
+`main` → `/docs`. The files under `docs/` are served directly.

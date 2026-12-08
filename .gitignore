@@ -1,6 +1,4 @@
 /.vscode/
-/_site/
-/.quarto/
 __pycache__/
 .DS_Store
 /.venv/
@@ -12,5 +10,4 @@ __pycache__/
 *.bak
 *.tex
 *.synctex.gz
-**/*.quarto_ipynb
 .env

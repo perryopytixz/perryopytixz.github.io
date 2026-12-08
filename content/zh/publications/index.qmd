@@ -1,9 +1,0 @@
----
-title: "发表"
-listing:
-  contents: "*.qmd"
-  sort: "date desc"
-  type: default
----
-
-这里是发表内容的归档页，期待我未来的论文能在这里亮相！
