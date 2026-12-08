@@ -14,5 +14,5 @@ The footer uses [Hits](https://hits.sh/) for its shared page view count. The cou
 over 520 views from the former homepage. Local previews display this starting value, and page
 loads on `perryopytixz.github.io` are counted by Hits.
 
-In GitHub Pages settings, select **Deploy from a branch** and publish from
-`main` → `/docs`. The files under `docs/` are served directly.
+The GitHub Pages source is **GitHub Actions**. The publishing workflow deploys the static
+files in `docs/` after changes to those files are pushed to `main`.
