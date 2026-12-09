@@ -37,6 +37,3 @@ corresponding backward scheme while requiring only one weighted tangent-cone pro
 closed-form manifold update per step, thereby avoiding repeated inner SQP iterations. Numerical
 experiments show that TaSP-KKT achieves retargeting quality comparable to, though slightly lower
 than, that of OmniRetarget while running approximately twice as fast.
-
-*Abstract from the [arXiv preprint](https://arxiv.org/abs/2610.41349), licensed under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
