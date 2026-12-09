@@ -1,4 +1,7 @@
 /.vscode/
+/dist/
+/node_modules/
+/.site-build-*/
 __pycache__/
 .DS_Store
 /.venv/

@@ -1,0 +1,15 @@
+{
+  "name": "pengyu-academic-homepage",
+  "private": true,
+  "engines": { "node": ">=22.12.0" },
+  "scripts": {
+    "build": "node scripts/build-site.mjs",
+    "build:preview": "node scripts/build-site.mjs --drafts"
+  },
+  "dependencies": {
+    "@mdit/plugin-katex": "1.2.1",
+    "katex": "0.19.1",
+    "markdown-it": "15.0.3",
+    "yaml": "2.9.1"
+  }
+}
